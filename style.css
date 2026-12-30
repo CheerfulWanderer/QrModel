@@ -1,0 +1,86 @@
+
+
+:root {
+  /* ===== Цвета ===== */
+  --color-white: hsl(0, 0%, 100%);
+
+  --color-slate-300: hsl(212, 45%, 89%);
+  --color-slate-500: hsl(216, 15%, 48%);
+  --color-slate-900: hsl(218, 44%, 22%);
+
+  /* Семантические алиасы (по назначению) */
+  --color-bg: var(--color-slate-300);          /* фон страницы */
+  --color-card: var(--color-white);            /* фон карточки */
+  --color-text: var(--color-slate-900);        /* основной текст (заголовок) */
+  --color-text-muted: var(--color-slate-500);  /* вторичный текст (описание) */
+
+  /* ===== Типографика ===== */
+  --font-family-base: "Outfit", sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+
+  --font-size-body: 15px;
+
+  /* ===== Раскладка ===== */
+  --layout-mobile: 375px;
+  --layout-desktop: 1440px;
+
+  /* ===== Радиусы и тени (для карточки) ===== */
+  --radius-card: 20px;
+  --radius-image: 10px;
+  --shadow-card: 0 25px 50px -12px hsl(218 44% 22% / 0.15);
+
+  /* ===== Отступы ===== */
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 40px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh; 
+  display: flex;
+  justify-content: center;
+  align-items: center;    
+  flex-direction: column;
+  background-color: var(--color-bg);
+  font-family: var(--font-family-base);
+  color: var(--color-text);
+}
+
+main {
+    flex: 1;
+    place-items: center;
+    padding: 24px;
+}
+
+.qr-img {
+    border-radius: var(--radius-image);
+    width: 100%;
+    
+}
+
+#qr-card {
+    max-width: 320px;
+    padding: 16px;
+    background-color: var(--color-card);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+}
+
+.desc{
+    text-align: center;
+    margin: var(--spacing-md);
+}
+
+.desc-header {
+    font-weight: var(--font-weight-bold);
+    font-size: 22px;
+}
+
+.desc-paragraph {
+    font-weight: var(--font-weight-regular);
+    font-size: var(--font-size-body);
+    color: var(--color-text-muted);
+}
+@media
